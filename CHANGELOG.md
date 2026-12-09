@@ -1,5 +1,27 @@
 # SNARL changelog
 
+## 1.0.0 (2026-12-09)
+The first full release. Thanks to our beta testers: almost everything new here comes from your notes.
+- **Type exact values:** right-click any knob (or the big SNARL knob) and pick "Type value...", or
+  Ctrl-click it (Cmd-click on Mac). Type in the knob's own unit: 45 (%), 1.5k (Hz), 2 s, -3 (dB).
+  Double-click still resets a knob.
+- **Rearrange the chain:** Fold, Talk, Comb, Metal, Drive and the new Smear can run in any order. Drag a
+  stage by its name in the MANGLE rack, or use its arrows. The order saves with your project and presets,
+  and changing it while a note plays never clicks. Squash and Wub always come last.
+- **Choose what the SNARL knob pushes:** the new LINKS button under the knob turns its pull on Fold, Talk
+  resonance, Grit, Comb, Drive and Squash on or off, one by one.
+- **Comb + / - switch:** pick buzzy (+) or hollow (-) with one click; the knob sets how strong.
+- **SMEAR,** a new stage: a chain of up to 24 allpass filters that turns every edge into a falling laser
+  chirp and smears the attack. Freq sets where, Focus how sharp.
+- **26 new presets (50 in all):** Reese, Sub, Pluck, Lead, Texture and FX sounds, plus more metallic pumps.
+  The preset menu is now grouped by type, and the arrows next to it step to the previous / next preset.
+- The wobble trace next to HOLD now follows the real wobble exactly, even while you turn knobs on a held
+  note (it used to look erratic, especially in FL Studio). Turning Pitch Env up on a held note no longer
+  makes the note swoop: the punch belongs to the next note.
+- A new instance opens at your chosen window size, and buttons respond to the first click on Mac.
+- Old projects and presets sound exactly the same: every new control starts neutral.
+- Coming in 1.1: your own wavetables and extra drawable LFOs.
+
 ## 0.9.0-beta.7 (2026-11-03)
 - DICE: roll a new sound in one click. Pick a style, speed and intensity, choose
   which parts may change, lock the ones you like. BACK undoes a roll, HOLD TO HEAR
