@@ -1,5 +1,10 @@
 # SNARL changelog
 
+## 1.0.1 (2026-12-14)
+- Wording: the Squash stage is now labelled "3-band squash", and its tooltips and the user guide describe it
+  in our own words. The user guide has new screenshots to match.
+- No sound changes: projects and presets sound exactly the same.
+
 ## 1.0.0 (2026-12-09)
 The first full release. Thanks to our beta testers: almost everything new here comes from your notes.
 - **Type exact values:** right-click any knob (or the big SNARL knob) and pick "Type value...", or
