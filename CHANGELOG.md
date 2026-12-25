@@ -1,5 +1,20 @@
 # SNARL changelog
 
+## 1.1.0 (2026-12-18)
+- **New: SNARL FX, included free with SNARL.** The whole SNARL chain as an effect: put it after any synth, or on any
+  audio track, and your sound replaces SNARL's growl source. The Talk pad, wobble, mangle chain, Squash, Wub, sub and
+  Snarl knob all work on it. An Input panel sets the level (AUTO keeps any source reacting the same), the pitch
+  (DETECT follows what it hears, KEY for chords and noisy sources; MIDI notes always win) and the sub (SPLIT keeps your
+  own low end, GEN adds SNARL's sine). Fold and Drive run 8x oversampled for clean highs, with an HQ switch for even
+  cleaner ones (offline renders always use HQ). On Mac it is a MIDI-controlled effect, so Logic can send it notes.
+  Your SNARL license unlocks it; the installer puts both plug-ins in place.
+- **Your own wavetables:** drag a WAV or AIFF onto SNARL, or press LOAD in the Source panel. Use one held note
+  rendered from any synth, a single cycle (a 4096-sample file counts as one cycle), or a wavetable WAV. The Wave knob
+  sweeps through it and the whole chain works on it. It saves inside your project and in your own presets; BUILT-IN
+  goes back.
+- The user guide has two new pages (Your own wavetables, SNARL FX) and the Start here card has a SNARL FX step.
+- Existing projects and presets sound exactly the same.
+
 ## 1.0.1 (2026-12-14)
 - Wording: the Squash stage is now labelled "3-band squash", and its tooltips and the user guide describe it
   in our own words. The user guide has new screenshots to match.
