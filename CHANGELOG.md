@@ -1,5 +1,9 @@
 # SNARL changelog
 
+## 1.1.1 (2026-12-31)
+- Trial: the 1.5 second mute now comes first after 10 seconds, then every 22.5 seconds, also in bounces. Your own wavetables need a license: the trial plays the built-in one, and your project keeps yours.
+- Licensed SNARL and SNARL FX sound and work exactly as in 1.1.0. Projects and presets open as before.
+
 ## 1.1.0 (2026-12-18)
 - **New: SNARL FX, included free with SNARL.** The whole SNARL chain as an effect: put it after any synth, or on any
   audio track, and your sound replaces SNARL's growl source. The Talk pad, wobble, mangle chain, Squash, Wub, sub and
